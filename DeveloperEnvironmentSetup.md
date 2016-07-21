@@ -11,3 +11,19 @@ _As a general rule, no reliance (dependency) is been made with an specific IDE f
 ## IntelliSense (Auto-complete)
 
 npm install -g typings
+
+## Links
+
+### Node
+
+* [Node API](https://nodejs.org/api/)
+
+### VS Code IDE
+
+* [IDE Extensions](https://marketplace.visualstudio.com/)
+* [Working with node](https://code.visualstudio.com/docs/runtimes/nodejs)
+
+### NPM
+
+* [NPM](https://www.npmjs.com/)
+* [NPM CLI] (https://docs.npmjs.com/cli/access)
