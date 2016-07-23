@@ -4,6 +4,22 @@ _As a general rule, no reliance (dependency) is been made with an specific IDE f
 
 ## Linting
 
+This project uses the [node-style-guide](https://github.com/felixge/node-style-guide) ([NPM](https://www.npmjs.com/package/node-style-guide) for source styling. 
+
+### IDE Support
+
+* VS Core - [ESLint Ext](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+
+### CLI
+
+To use eslint from the command line, a global install of eslint is required
+
+`npm install -g eslint`
+
+The command to eslint a source code file is
+
+`eslint yourfile.js`
+
 ## Hinting
 
 ## Formatting
