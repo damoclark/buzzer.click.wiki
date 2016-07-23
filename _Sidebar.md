@@ -4,4 +4,4 @@
 
 # Buzzer click Docs
 
-[Developer environment setup](DeveloperEnvironmentSetup)
+[Developer environment setup](Developer environment setup)
