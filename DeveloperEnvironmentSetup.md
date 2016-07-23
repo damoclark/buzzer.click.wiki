@@ -21,10 +21,6 @@ To get eslint to provide feedback for the source file, the following command can
 
 `eslint {path to your js file}`
 
-## Hinting
-
-TBA
-
 ## Formatting
 
 This project uses the [node-style-guide](https://github.com/felixge/node-style-guide) (([NPM Package](https://www.npmjs.com/package/node-style-guide)) for source styling. 
