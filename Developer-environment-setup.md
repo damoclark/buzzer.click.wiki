@@ -54,7 +54,7 @@ For IDEs or text editors that support IntelliSense (Auto-complete), the followin
 Read more about typings and VS Code [here](typings install dt~node --global
 typings install dt~express dt~serve-static dt~express-serve-static-core --global).
 
-## Links
+## Other general developer links
 
 ### Node
 
