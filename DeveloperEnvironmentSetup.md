@@ -4,7 +4,7 @@ _As a general rule, no reliance (dependency) has been made with any specific IDE
 
 ## Linting
 
-This project uses the [js-beautify](https://github.com/beautify-web/js-beautify) ([NPM Package](https://www.npmjs.com/package/js-beautify)) for source formatting. 
+This project uses the [node-style-guide](https://github.com/felixge/node-style-guide) (([NPM Package](https://www.npmjs.com/package/node-style-guide)) for source styling. 
 
 ### IDE Support
 
@@ -23,7 +23,7 @@ To get eslint to provide feedback for the source file, the following command can
 
 ## Formatting
 
-This project uses the [node-style-guide](https://github.com/felixge/node-style-guide) (([NPM Package](https://www.npmjs.com/package/node-style-guide)) for source styling. 
+This project uses the [js-beautify](https://github.com/beautify-web/js-beautify) ([NPM Package](https://www.npmjs.com/package/js-beautify)) for source formatting. 
 
 ### IDE Support
 
