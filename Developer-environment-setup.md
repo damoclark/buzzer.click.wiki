@@ -48,7 +48,9 @@ To beautify a source code file from the command line, the following command can 
 For IDEs or text editors that support IntelliSense (Auto-complete), the following NPM command is recommend to be run in order to supply the correct javascript type definitions.
 
 `npm install -g typings`
+
 `typings install dt~node --global`
+
 `typings install dt~express dt~serve-static dt~express-serve-static-core --global`
 
 Read more about typings and VS Code [here](typings install dt~node --global
