@@ -5,3 +5,5 @@
 # Buzzer click Docs
 
 [Developer environment setup](Developer environment setup)
+
+[Coding standards](Coding standards)
