@@ -4,7 +4,7 @@ _As a general rule, no reliance (dependency) has been made with any specific IDE
 
 ## Linting
 
-This project uses the [node-style-guide](https://github.com/felixge/node-style-guide) (([NPM Package](https://www.npmjs.com/package/node-style-guide)) for source styling. 
+In addition to [the coding standards](coding standards), this project uses the [node-style-guide](https://github.com/felixge/node-style-guide) (([NPM Package](https://www.npmjs.com/package/node-style-guide)) for source styling. 
 
 ### IDE Support
 
