@@ -1,5 +1,7 @@
 * [Getter/Setters](#gettersetters-accessorsmutators)
 
+_Note: because a missing getter or setter doesn't throw an error, if you define a readonly or write-only property you should also throw an error for incorrect usuage._
+
 ## Getter/Setters (Accessors/Mutators)
 
     /**
