@@ -1,5 +1,5 @@
 * [Getter/Setters](#gettersetters-accessorsmutators)
-* [Private field and methods](#privatefieldsandmethods)
+* [Private field and methods](#private-fields-and-methods)
 
 ## Getter/Setters (Accessors/Mutators)
 
