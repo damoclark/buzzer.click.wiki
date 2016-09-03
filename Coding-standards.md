@@ -66,3 +66,7 @@ A private field and method should start with an `_` (underscore). This allows fo
             this._id = val;
         }
     });
+
+    Participant.prototype._incrementCounter = function() {
+        this._counter++;
+    }
