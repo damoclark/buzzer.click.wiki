@@ -1,5 +1,3 @@
-#User Documentation
-***
 It is assumed that the application is being hosted by the local machine therefore the web address used in this documentation will be `localhost`, please replace this web address to suit your environment.
 ###Index page http://localhost/ 
 <table>
