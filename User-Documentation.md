@@ -7,7 +7,7 @@ When you navigate to the homepage you will be presented by three buttons; "New",
 <br /><i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i>
 
 </td>
-<td></td>
+<td>[[https://github.com/damoclark/buzzer.click/wiki/Images/index.png]]</td>
 </tr>
 </table>
 ###Creating a new session: /New (http://localhost:/New)
