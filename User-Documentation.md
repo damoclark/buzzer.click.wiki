@@ -7,7 +7,32 @@ When you navigate to the homepage you will be presented by three buttons; "New",
 <br /><i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i>
 
 </td>
-<td>Test2</td>
+<td></td>
+</tr>
+</table>
+###Creating a new session: /New (http://localhost:/New)
+<table>
+<tr>
+<td>
+Fill in the form fields to set initial session settings.
+<br />
+Available settings are:
+<ul>
+<li>Individual
+<ul>
+<li>Session name</li>
+<li>Max Players (leave blank or set to 0 for unlimited)</li>
+</ul>
+</li>
+<li>Team
+<ul>
+<li>Session name</li>
+</ul>
+</li>
+</ul>
+
+</td>
+<td></td>
 </tr>
 </table>
 
