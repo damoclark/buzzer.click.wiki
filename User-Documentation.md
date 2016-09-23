@@ -1,19 +1,21 @@
 It is assumed that the application is being hosted by the local machine therefore the web address used in this documentation will be `localhost`, please replace this web address to suit your environment.
-###Index page http://localhost/ 
 <table>
 <tr>
 <td>
+<h3>Index page http://localhost/</h3>
+<table>
+<tr>
+<td valign="top">
 When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".
-<br /><i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i>
-
+<br /><br /><i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i>
 </td>
-<td>[[https://github.com/damoclark/buzzer.click/wiki/Images/index.png]]</td>
+<td width="450"><img width="450" src="../Images/Index.png" /></td>
 </tr>
 </table>
 ###Creating a new session: /New (http://localhost:/New)
 <table>
 <tr>
-<td>
+<td valign="top">
 Fill in the form fields to set initial session settings.
 <br />
 Available settings are:
@@ -32,7 +34,11 @@ Available settings are:
 </ul>
 
 </td>
-<td></td>
+<td width="450"><img width="450" src="../Images/CreateSession_Individual.png" /><br />
+<img width="450" src="../Images/CreateSession_Teams.png" />
+</td>
 </tr>
 </table>
-
+</td>
+</tr>
+</table>
