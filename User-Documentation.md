@@ -1,5 +1,4 @@
 It is assumed that the application is being hosted by the local machine therefore the web address used in this documentation will be `localhost`, please replace this web address to suit your environment.
-
 <p><strong>Index: /index.html (http://localhost/)</strong></p>
 <table width="100%">
 <tbody>
@@ -7,7 +6,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <td width="50%">
 <p>When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> <br /> <em>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</em></p>
 </td>
-<td width="50%">&nbsp;</td>
+<td width="50%"> </td>
 </tr>
 </tbody>
 </table>
@@ -43,7 +42,7 @@ It is assumed that the application is being hosted by the local machine therefor
 </ul>
 </td>
 <td width="50%">
-<p><br /> </p>
+<p> </p>
 </td>
 </tr>
 <tr>
@@ -51,7 +50,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>Select <strong>Create</strong> to create the game. If popups are enabled in your browser, then a share window (/Share) and manage page (/Manage) will appear.</p>
 </td>
 <td width="50%">
-<p>&nbsp;</p>
+<p> </p>
 </td>
 </tr>
 </tbody>
@@ -77,7 +76,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>The management interface actions buttons are disabled and re-enabled depending on the session state.</p>
 </td>
 <td width="50%">
-<p><br /> </p>
+<p> </p>
 </td>
 </tr>
 <tr>
@@ -87,3 +86,70 @@ It is assumed that the application is being hosted by the local machine therefor
 </tr>
 </tbody>
 </table>
+<p><strong>Joining a session: /Join (http://localhost/Join)</strong></p>
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%">
+<p>There are three ways to join a session:</p>
+<p>1.    Scan the QR code on the result page (/Share) from your phone or tablet.</p>
+<p>2.    Type the unique join URL that’s presented on the result page (/Share)</p>
+<p>3.    Navigate to /Join, type the 6-digit session id. (session id is converted to capitals automatically)</p>
+<p>Once you have navigated to the join page you simply enter a username that you would like to use and press <strong>Join</strong></p>
+<p> </p>
+<p>If the username is taken an alert box will indicate an error.</p>
+</td>
+<td width="50%">
+<p> </p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<p>If the session settings specify that <strong>players choose</strong> the team leader, then the first connected user is prompted to be promoted to team leader. If they select no then the next user is prompted etc..</p>
+<p>After accepting the team leader role you may also be asked to set a new team name (this setting is specified by the host in the <strong>Create Session</strong> interface)</p>
+</td>
+<td width="50%">
+<p> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Contestant Interface: /Contestant (http://localhost/Contestant)</strong></p>
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%">
+<p>The contestant interface provides the following actions:</p>
+<ul>
+<li>Buzzer</li>
+<li>Participant / Team information</li>
+<li>Session Information</li>
+</ul>
+<p>The contestant interface buzzer is disabled and re-enabled depending on the session state.</p>
+<p>Performing a buzzer press when the buzzer is disabled will display a warning alert on the screen.</p>
+</td>
+<td width="50%">
+<p> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Results Interface: /Share (http://localhost/Share)</strong></p>
+<table width="100%">
+<tbody>
+<tr>
+<td width="50%">
+<p>The results interface provides the following features:</p>
+<ul>
+<li>Participant / team information</li>
+<li>Session information</li>
+<li>Join session information</li>
+</ul>
+</td>
+<td width="50%">
+<p> </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong> </strong></p>
