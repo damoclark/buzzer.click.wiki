@@ -1,22 +1,11 @@
 It is assumed that the application is being hosted by the local machine therefore the web address used in this documentation will be `localhost`, please replace this web address to suit your environment.
 ###Index page http://localhost/</h3>
-<table>
-<tr>
-<td valign="top">
-When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".
-<br /><br /><i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i>
-</td>
-<td>
-![](wiki/Images/Index.png)
-</td>
-</tr>
-</table>
+| Instructions | Screenshot |
+| --- | --- |
+| When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> _Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application_ | ![](wiki/Images/Index.png) |
+
 ###Creating a new session: /New (http://localhost:/New)
-<table>
-<tr>
-<td valign="top">
-Fill in the form fields to set initial session settings.
-<br />
+| Fill in the form fields to set initial session settings.
 Available settings are:
 <ul>
 <li>Individual
@@ -32,10 +21,7 @@ Available settings are:
 </li>
 </ul>
 
-</td>
-<td>
+|
+
 ![](wiki/Images/CreateSession_Individual.png)
-![](wiki/Images/CraeteSession_Teams.png)
-</td>
-</tr>
-</table>
+![](wiki/Images/CreateSession_Teams.png)|
