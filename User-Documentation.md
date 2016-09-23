@@ -7,8 +7,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> <br /> <em>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</em></p>
 </td>
 <td width="50%">
-<a href="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" target="BuzzerWebAppImage">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" /></a>
 </td>
 </tr>
 </tbody>
@@ -45,9 +44,9 @@ It is assumed that the application is being hosted by the local machine therefor
 </ul>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Teams.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_ManualTeamName.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Individual.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Teams.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_Teams.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_ManualTeamName.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_ManualTeamName.png" /></a>
 </td>
 </tr>
 <tr>
@@ -55,9 +54,9 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>Select <strong>Create</strong> to create the game. If popups are enabled in your browser, then a share window (/Share) and manage page (/Manage) will appear.</p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_CreateButton.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_CreateButton.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/CreateSession_CreateButton.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" /></a>
 </td>
 </tr>
 </tbody>
@@ -83,8 +82,8 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>The management interface actions buttons are disabled and re-enabled depending on the session state.</p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_BuzzIn.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_BuzzIn.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_BuzzIn.png" /></a>
 </td>
 </tr>
 <tr>
@@ -108,7 +107,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>If the username is taken an alert box will indicate an error.</p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession.png" /></a>
 </td>
 </tr>
 <tr>
@@ -117,8 +116,8 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>After accepting the team leader role you may also be asked to set a new team name (this setting is specified by the host in the <strong>Create Session</strong> interface)</p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamLeader.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamName.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamLeader.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamLeader.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamName.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_TeamName.png" /></a>
 </td>
 </tr>
 </tbody>
@@ -138,9 +137,9 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>Performing a buzzer press when the buzzer is disabled will display a warning alert on the screen.</p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_Success.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_Success.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_Success.png" /></a>
 </td>
 </tr>
 </tbody>
@@ -158,9 +157,9 @@ It is assumed that the application is being hosted by the local machine therefor
 </ul>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_BuzzIn.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_Success.png" />
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_BuzzIn.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_BuzzIn.png" /></a>
+<a href="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_Success.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_Success.png" /></a>
 </td>
 </tr>
 </tbody>
