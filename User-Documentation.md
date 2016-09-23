@@ -3,7 +3,7 @@ It is assumed that the application is being hosted by the local machine therefor
 ###Index page http://localhost/
 <table width="100%"><tr>
 <td valign="top" width="50%">
-When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /><br /> _Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application_ </td><td width="50%">
+When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /><br /> <i>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</i> </td><td width="50%">
 <img src="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" /> 
 </td></tr></table>
 
