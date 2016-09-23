@@ -2,7 +2,7 @@ It is assumed that the application is being hosted by the local machine therefor
 ###Index page http://localhost/</h3>
 | Instructions | Screenshot |
 | --- | --- |
-| When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> _Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application_ | ![](wiki/Images/Index.png) |
+| When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> _Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application_ | ![](./wiki/Images/Index.png) |
 
 ###Creating a new session: /New (http://localhost:/New)
 | Fill in the form fields to set initial session settings.
