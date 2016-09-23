@@ -7,7 +7,7 @@ It is assumed that the application is being hosted by the local machine therefor
 <p>When you navigate to the homepage you will be presented by three buttons; "New", "Join", "Results".<br /> <br /> <em>Android users will see a fourth button `Scan QR Code` which can be used to open the default QR Code scanning application</em></p>
 </td>
 <td width="50%">
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" />
+<img src="https://github.com/damoclark/buzzer.click/wiki/Images/Index.png" onclick="window.open(this.src)" />
 </td>
 </tr>
 </tbody>
@@ -158,7 +158,7 @@ It is assumed that the application is being hosted by the local machine therefor
 </td>
 <td width="50%">
 <img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual.png" />
-<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_BuzzIn.png" /
+<img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_BuzzIn.png" />
 <img src="https://github.com/damoclark/buzzer.click/wiki/Images/ShareSession_Individual_Success.png" />
 </td>
 </tr>
