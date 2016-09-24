@@ -1,8 +1,8 @@
 [Home](Home)
 
-[Milestones](Milestones)
+[User Documentation](../User-Documentation)
 
-# Buzzer click Docs
+# Buzzer Click Docs
 
 [Developer environment setup](Developer environment setup)
 
