@@ -1,6 +1,6 @@
 [Home](Home)
 
-[User Documentation](../User-Documentation)
+[User Documentation](../wiki/User-Documentation)
 
 # Buzzer Click Docs
 
