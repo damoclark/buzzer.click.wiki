@@ -189,16 +189,20 @@ will be `localhost`, please replace this web address to suit your environment.
 <p><strong>Alerts, Warnings and Errors</strong></p>
 <table width="100%">
     <tbody>
+         <tr>
+              <td>
+                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Error_ServerDisconnect.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Error_ServerDisconnect.png" /></a>
+                <td>
+         </tr>
         <tr>
-            <td width="50%">
+           <td>
                 <p>Error: Server Disconnected</p>
                 <p>Cause: Server offline or restarted</p>
                 <p>Notes: This type of failure usually results in the session data being cleared. A new session will need to
                     be setup and contestants would need to rejoin. It is usually followed by the <strong>Session data not found</strong>                    alert.</p>
-            </td>
-            <td width="50%">
-                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Error_ServerDisconnect.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Error_ServerDisconnect.png" /></a>
-            </td>
+        </td>
+         </tr>
+         
         </tr>
         <tr>
             <td width="50%">
