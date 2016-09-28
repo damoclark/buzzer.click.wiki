@@ -125,7 +125,7 @@ will be `localhost`, please replace this web address to suit your environment.
                 <p>If the session settings specify that <strong>players choose</strong> a team, then every user is prompted to select a team from a drop down menu.
             </td>
             <td width="50%">
-                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_Teams-ChooseTeams.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_Teams-ChooseTeam.png" /></a>
+                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_Teams_ChooseTeams.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/JoinSession_Teams_ChooseTeam.png" /></a>
             </td>
         </tr>
         <tr>
