@@ -93,6 +93,8 @@ will be `localhost`, please replace this web address to suit your environment.
             <td width="50%">
                 <a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual.png" /></a>
                 <a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_BuzzIn.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_BuzzIn.png" /></a>
+                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_Edit.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Individual_Edit.png" /></a>
+                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Teams_Edit.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/ManageSession_Teams_Edit.png" /></a>
             </td>
         </tr>
         <tr>
@@ -108,10 +110,11 @@ will be `localhost`, please replace this web address to suit your environment.
     <tbody>
         <tr>
             <td width="50%">
-                <p>There are three ways to join a session:</p>
+                <p>There are four ways to join a session:</p>
                 <p>1.    Scan the QR code on the result page (/Share) from your phone or tablet.</p>
                 <p>2.    Type the unique join URL that’s presented on the result page (/Share)</p>
                 <p>3.    Navigate to /Join, type the 6-digit session id. (session id is converted to capitals automatically)</p>
+                <p>4.    Use the <strong>Email session link</strong> button to send the join URL via your default email client</p>
                 <p>Once you have navigated to the join page you simply enter a username that you would like to use and press
                     <strong>Join</strong></p>
                 <p> </p>
@@ -161,6 +164,7 @@ will be `localhost`, please replace this web address to suit your environment.
             <td width="50%">
                 <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual.png" /></a>
                 <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn.png" /></a>
+                <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn_Disabled.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_BuzzIn_Disabled.png" /></a>
                 <a href="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_Success.png" target="BuzzerWebAppImage"><img src="https://github.com/damoclark/buzzer.click/wiki/Images/Contestant_Individual_Success.png" /></a>
             </td>
         </tr>
